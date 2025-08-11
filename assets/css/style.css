@@ -1,0 +1,101 @@
+body{
+height: 100vh;
+}
+
+header , footer{
+    height: 150px;
+    background-color: rgb(89, 162, 230);
+    color: whitesmoke;
+    line-height: 150px ;
+    text-align: center;
+    font-size: 30px;
+}
+
+.heightBox{
+    height: 100%;
+}
+
+.boxShadow{
+    box-shadow: 10px 0 15px rgb(180, 59, 38);
+}
+
+.vAlign{
+    vertical-align: middle;
+}
+
+.lHeight{
+    line-height: 80px;
+}
+
+.wSpacing{
+    word-spacing: 14px;
+}
+
+.tCenter{
+    text-align: center;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    word-spacing: -4px;
+}
+
+.box2{
+    width: 90%;
+    display: inline-block;
+    margin-top: 10px;
+    border: 4px dashed red;
+    border-radius: 6px;
+}
+
+.box4{
+    width: 25%;
+    height: 100%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.box4 h3{
+    margin-top: 15px;
+    margin-bottom: 9px;
+}
+
+.powerSize{
+    word-spacing: 4px;
+    margin-left: 12px;
+    margin-bottom: 12px;
+}
+
+
+
+.powerSize img{
+    vertical-align: bottom;
+}
+
+.box4 b{
+    color: blue;
+    font-size: 20px;
+}
+
+
+
+.ballsSpacing{
+    word-spacing: 6px;
+}
+
+.btn{
+    background-color: rgb(30, 255, 0);
+    color: black;
+    width: 75%;
+    height: 30px;
+    border-radius: 90px;
+    font-size: large;
+}
+
+@media (max-width:700px) {
+    li{
+        width: 100% !important;
+    }
+}
+
